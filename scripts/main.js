@@ -87,6 +87,7 @@ function getPostData(json) {
     document.getElementById("articleContainer").appendChild(article);
     document.getElementById("articleContainer").appendChild(document.createElement("br"));
 }
+
 function jumpToPage(next) {
     switch (next) {
         case true:
